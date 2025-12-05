@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo{
+    height: 50px;
+    width: 114px;
+}
+
+.nav-item>a{
+    color: black;
+    font-weight: 700;
+    padding-left: 1.5rem;
+
+}
+.header-navbar1{
+    height: 30vh;
+    width: 100%;
+}
+
+.bla-logo{
+    height: 80px;
+    width: 80px;
+}
